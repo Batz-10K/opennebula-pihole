@@ -1,0 +1,6 @@
+NAME = add-dns-entry
+TYPE = state
+COMMAND = pihole/pihole-customdns.sh
+ARGUMENTS = "$TEMPLATE register"
+ON = RUNNING
+RESOURCE = VM

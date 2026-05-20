@@ -1,0 +1,6 @@
+NAME = remove-dns-entry 
+TYPE = state
+COMMAND = pihole/pihole-customdns.sh
+ARGUMENTS = "$TEMPLATE unregister"
+ON = DONE
+RESOURCE = VM
